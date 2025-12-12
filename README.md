@@ -1,6 +1,6 @@
-# <center>**Blinkit Data Analysis using SQL**</center>
+# <center>**Blinkit Grocery Data Analysis using SQL**</center>
 
-**Tools Used :** SQL,Excel
+**Tools Used :** SQL
 
 [Dataset Used](https://www.kaggle.com/datasets/arunkumaroraon/blinkit-grocery-dataset?select=BlinkIT-Grocery-Data.csv)
 
